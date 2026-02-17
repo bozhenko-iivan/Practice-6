@@ -9,5 +9,6 @@ public class TightCheckoutProcessor {
             notifier.sendReceipt(email, total);
         }
         return result;
+
     }
 }
